@@ -1,0 +1,3 @@
+Backup created successfully!
+Backup file: /home/krish44/DeveloperPortfolio_Backups/backup_2026-12-07_18-50-05.tar.gz
+Backup size: 184K
