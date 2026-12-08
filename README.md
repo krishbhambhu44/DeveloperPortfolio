@@ -143,6 +143,9 @@ Created professional documentation and a personal developer portfolio.
 
 ![GitHub Profile](Screenshots/github_profile.png)
 
+### LinkedIn Profile
+
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
 ---
 
 ## 📄 Additional Documents
@@ -150,6 +153,7 @@ Created professional documentation and a personal developer portfolio.
 - [My Resume](Portfolio/resume.pdf)
 - [My Learning Roadmap](Portfolio/learning_roadmap.md)
 - [GitHub Profile](https://github.com/krishbhambhu44)
+- [LinkedIn Profile](https://www.linkedin.com/in/krish-bhambhu-766b57454/)
 
 ## 🎯 Learning Goals
 
@@ -175,6 +179,7 @@ KR Mangalam University
 
 - GitHub: [@krishbhambhu44](https://github.com/krishbhambhu44)
 - Email: krishbhambhu888@gmail.com
+- LinkedIn: [Krish Bhambhu](https://www.linkedin.com/in/krish-bhambhu-766b57454/)
 
 ---
 
