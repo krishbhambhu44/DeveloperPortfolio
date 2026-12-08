@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krish Bhambhu | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f3ed;
+            color: #292d27;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #f5f3ed;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #292d27;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #718568;
+        }
+
+        .hero {
+            padding: 110px 8%;
+            background-color: #e8e9df;
+        }
+
+        .hero p {
+            color: #718568;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            max-width: 650px;
+        }
+
+        .hero h2 {
+            font-size: 23px;
+            font-weight: normal;
+            margin-top: 15px;
+            color: #60665b;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #52664c;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .button:hover {
+            background-color: #394b35;
+        }
+
+        section {
+            padding: 75px 8%;
+        }
+
+        .section-title {
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .about-text {
+            max-width: 750px;
+            color: #62665e;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background-color: #e5e8dc;
+            padding: 15px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .project-card {
+            background-color: white;
+            padding: 30px;
+            max-width: 650px;
+            border-radius: 8px;
+            border: 1px solid #e1e1d8;
+        }
+
+        .project-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #62665e;
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #52664c;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .contact {
+            background-color: #e8e9df;
+        }
+
+        .contact a {
+            color: #52664c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #292d27;
+            color: white;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">KB.</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <div class="hero">
+        <p>HELLO, WORLD! I'M</p>
+
+        <h1>Krish Bhambhu.</h1>
+
+        <h2>B.Tech CSE Student | Data Science Enthusiast</h2>
+
+        <a href="#projects" class="button">Explore My Work</a>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me.</h2>
+
+        <p class="about-text">
+            I'm Krish Bhambhu, a first-year B.Tech Computer Science
+            Engineering student specializing in Data Science at
+            KR Mangalam University.
+
+            I'm currently building my foundations in programming,
+            computer science and technology.
+
+            I enjoy learning new technologies, experimenting with
+            code and building practical projects.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills.</h2>
+
+        <div class="skills-container">
+            <div class="skill">C Programming</div>
+            <div class="skill">Python</div>
+            <div class="skill">Linux</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Bash Scripting</div>
+            <div class="skill">Markdown</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects.</h2>
+
+        <div class="project-card">
+
+            <h3>DeveloperPortfolio</h3>
+
+            <p>
+                A beginner developer ecosystem portfolio documenting
+                my learning journey.
+
+                It includes Linux system documentation, automated
+                shell scripts, API integration, technical documentation
+                and my learning roadmap.
+            </p>
+
+            <a href="https://github.com/krishbhambhu44/DeveloperPortfolio"
+               target="_blank">
+                View Project on GitHub →
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Let's Connect.</h2>
+
+        <p>Email:
+            <a href="mailto:krishbhambhu888@gmail.com">
+                krishbhambhu888@gmail.com
+            </a>
+        </p>
+
+        <p>GitHub:
+            <a href="https://github.com/krishbhambhu44" target="_blank">
+                github.com/krishbhambhu44
+            </a>
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Krish Bhambhu | Personal Portfolio
+    </footer>
+
+</body>
+</html>
